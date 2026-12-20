@@ -2,8 +2,6 @@
 
 End-to-end analysis of credit card customer churn using **Excel**, **SQL (MySQL)** and **Power BI**.
 
-![Dashboard preview](images/dashboard.png)
-
 ## Business Question
 
 Which customers are leaving the bank, and what early warning signs can the bank act on?
